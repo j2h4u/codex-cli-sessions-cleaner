@@ -1,0 +1,23 @@
+[project]
+name = "codex-cli-sessions-cleaner"
+version = "0.1.0"
+description = "Read-only detector for anomalously long Codex JSONL records"
+requires-python = ">=3.11"
+dependencies = ["orjson>=3.11,<4", "xxhash>=3.6,<4"]
+
+[project.scripts]
+codex-session-lines = "codex_session_lines:main"
+
+[dependency-groups]
+dev = ["pytest>=8,<9"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/codex_session_lines.py"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
