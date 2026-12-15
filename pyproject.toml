@@ -9,7 +9,7 @@ dependencies = ["orjson>=3.11,<4", "xxhash>=3.6,<4"]
 codex-session-lines = "codex_session_lines:main"
 
 [dependency-groups]
-dev = ["pytest>=8,<9"]
+dev = ["pytest>=8,<10"]
 
 [build-system]
 requires = ["hatchling"]
